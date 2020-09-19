@@ -2,8 +2,8 @@
 UI Elements library contains several custom views and helper classes <br/>
 ### Currently implemented views:
 * [SimpleSpinnerView](https://github.com/aliceapps/UiElements/wiki/SimpleSpinnerView)
-* [ImageSpinnerView](https://github.com/aliceapps/UiElements/wiki/ImageSpinnerView)<br/>
-Currently implemented classes:
+* [ImageSpinnerView](https://github.com/aliceapps/UiElements/wiki/ImageSpinnerView)
+### Currently implemented classes:
 * SimpleSpinnerAdapter
 * ImageSpinnerAdapter
 * DatePickerUtils

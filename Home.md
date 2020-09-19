@@ -29,6 +29,20 @@ Example:<br/>
 `app:image_spinner_item_layout="@layout/item_layout"`<br/>
 `app:image_spinner_images="@array/images"`<br/>
                 `app:image_spinner_selected_value="@={simpleSelectedValue.valueString}" />`<br/>
+
+### SimpleSpinnerAdapter
+It's possible to initialize **SimpleSpinnerAdapter** programmatically.<br/>
+Example:<br/>
+`SimpleSpinnerAdapter adapterEntries = new SimpleSpinnerAdapter(context, entries, values, layoutId);`<br/>
+`adapterEntries.setDropDownViewResource(layoutId);`<br/>
+`setAdapter(adapterEntries);`
+
+### ImageSpinnerAdapter
+It's possible to initialize **ImageSpinnerAdapter** programmatically.<br/>
+Example:<br/>
+ `ImageSpinnerAdapter adapterEntries = new ImageSpinnerAdapter(context, entries, values, layoutId, imagesId);`<br/>
+        `adapterEntries.setDropDownViewResource(layoutId);`<br/>
+        `setAdapter(adapterEntries);`
 ## How to install the library
 Add the dependency<br/>
 `dependencies {`<br/>

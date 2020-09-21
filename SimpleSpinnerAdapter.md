@@ -1,5 +1,5 @@
 ## Available SimpleSpinnerAdapter constructors
-### `public SimpleSpinnerAdapter(@NonNull Context context, int entries, int values)`
+### `SimpleSpinnerAdapter(@NonNull Context context, int entries, int values)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter

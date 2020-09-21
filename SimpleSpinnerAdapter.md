@@ -4,7 +4,7 @@ Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter
 * _`int values`_ - id of string-array that contains values for adapter
-### `public SimpleSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId)`
+### `SimpleSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter

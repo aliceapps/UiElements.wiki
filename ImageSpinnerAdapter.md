@@ -1,25 +1,25 @@
 ## Available ImageSpinnerAdapter constructors
-### ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int images)
+### `ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int images)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter
 * _`int values`_ - id of string-array that contains values for adapter
 * _`int images`_ - id of integer-array that contains image resources for adapter
-### ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId, List<Integer> images)
+### `ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId, List<Integer> images)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter
 * _`int values`_ - id of string-array that contains values for adapter
 * _`int textViewResourceId`_ - layout ID for spinner adapter
 * _`int images`_ - list of image resources for adapter
-### ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId, int images)
+### `ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId, int images)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`int entries`_ - id of string-array that contains entries for adapter
 * _`int values`_ - id of string-array that contains values for adapter
 * _`int textViewResourceId`_ - layout ID for spinner adapter
 * _`int images`_ - id of integer-array that contains image resources for adapter
-### ImageSpinnerAdapter(@NonNull Context context, CharSequence[] entries, CharSequence[] values, int textViewResourceId, int images)
+### `ImageSpinnerAdapter(@NonNull Context context, CharSequence[] entries, CharSequence[] values, int textViewResourceId, int images)`
 Parameters:<br/>
 * _`Context context`_ - current context
 * _`CharSequence[] entries`_ - array that contains entries for adapter

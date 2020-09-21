@@ -27,3 +27,19 @@ Parameters:<br/>
 Method throws an error if dialog can't be shown
 ### `public TimePickerDialog.OnTimeSetListener loadTimePickerListener()`
 Initializes TimePickerDialog.OnTimeSetListener listener that can be used to set the time.<br/>
+
+## Style examples
+`<style name="TimePicker" parent="Theme.AppCompat.Light.Dialog">`<br/>
+        `<item name="colorAccent">@color/colorAccent</item>`<br/>
+        `<item name="colorControlActivated">@color/colorAccent</item>`<br/>
+        `<item name="android:textColorPrimary">@color/colorPrimaryDark</item>`<br/>
+        `<item name="android:textColorSecondary">@color/colorPrimary</item>`<br/>
+        `<item name="android:buttonBarNegativeButtonStyle">@style/ButtonTheme</item>`<br/>
+        `<item name="android:buttonBarPositiveButtonStyle">@style/ButtonTheme</item>`<br/>
+        `<item name="android:textColorHint">@color/colorHint</item>`<br/>
+    `</style>`<br/><br/>
+`<style name="ButtonTheme" parent="Widget.AppCompat.Button.Borderless.Colored">`<br/>
+        `<item name="android:tint">@color/colorAccentDark</item>`<br/>
+        `<item name="android:textColor">@color/colorAccentDark</item>`<br/>
+        `<item name="android:textStyle">bold</item>`<br/>
+    `</style>`

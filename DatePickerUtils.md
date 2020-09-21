@@ -26,3 +26,28 @@ Parameters:<br/>
 Method throws an error if dialog can't be shown
 ### `public DatePickerDialog.OnDateSetListener loadDatePickerListener()`
 Initializes DatePickerDialog.OnDateSetListener listener that can be used to set the date.<br/>
+
+## Style examples
+### Spinner format
+`<style name="DatePickerSpinner" parent="Theme.AppCompat.Light.Dialog">`<br/>
+        `<item name="android:background">@color/colorLight</item>`<br/>
+        `<item name="android:datePickerStyle">@style/PickerSpinnerStyle</item>`<br/>
+        `<item name="colorAccent">@color/colorAccentDark</item>`<br/>
+        `<item name="android:windowNoTitle">true</item>`<br/>
+        `<item name="android:windowFullscreen">false</item>`<br/>
+        `<item name="android:textColor">@color/colorAccentDark</item>`<br/>
+        `<item name="android:textStyle">bold</item>`<br/>
+        `<item name="android:editTextStyle">@style/PickerEditText</item>`<br/>
+        `<item name="android:colorControlNormal" tools:targetApi="lollipop">@color/colorAccent</item>`<br/>
+        `<item name="android:buttonBarNegativeButtonStyle">@style/ButtonTheme</item>`<br/>
+        `<item name="android:buttonBarPositiveButtonStyle">@style/ButtonTheme</item>`<br/>
+    `</style>`
+## Calendar format
+`<style name="DatePickerCalendar" parent="Theme.AppCompat.Light.Dialog">`<br/>
+        `<item name="colorAccent">@color/colorAccent</item>`<br/>
+        `<item name="colorControlActivated">@color/colorAccent</item>`<br/>
+        `<item name="android:textColorPrimary">@color/colorPrimaryDark</item>`<br/>
+        `<item name="android:textColorSecondary">@color/colorPrimary</item>`<br/>
+        `<item name="android:buttonBarNegativeButtonStyle">@style/ButtonTheme</item>`<br/>
+        `<item name="android:buttonBarPositiveButtonStyle">@style/ButtonTheme</item>`<br/>
+    `</style>`

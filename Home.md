@@ -43,6 +43,19 @@ Example:<br/>
  `ImageSpinnerAdapter adapterEntries = new ImageSpinnerAdapter(context, entries, values, layoutId, imagesId);`<br/>
         `adapterEntries.setDropDownViewResource(layoutId);`<br/>
         `setAdapter(adapterEntries);`
+
+### DatePickerUtils
+Example:<br/>
+`DatePickerUtils picker = new DatePickerUtils(dateField, R.style.DatePickerCalendar, this);`<br/>
+        `final DatePickerDialog.OnDateSetListener datePickerListener = picker.loadDatePickerListener();`<br/>
+        `dateField.setOnClickListener(view -> {`<br/>
+            `try {`<br/>
+                `picker.showDatePicker(datePickerListener);`<br/>
+            `} catch (Throwable throwable) {`<br/>
+                `throwable.printStackTrace();`<br/>
+            `}`<br/>
+        `});`
+
 ## How to install the library
 Add the dependency<br/>
 `dependencies {`<br/>

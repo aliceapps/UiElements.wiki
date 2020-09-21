@@ -41,7 +41,19 @@ Initializes DatePickerDialog.OnDateSetListener listener that can be used to set 
         `<item name="android:colorControlNormal" tools:targetApi="lollipop">@color/colorAccent</item>`<br/>
         `<item name="android:buttonBarNegativeButtonStyle">@style/ButtonTheme</item>`<br/>
         `<item name="android:buttonBarPositiveButtonStyle">@style/ButtonTheme</item>`<br/>
-    `</style>`
+    `</style>`<br/><br/>
+    `<style name="PickerSpinnerStyle" parent="android:Widget.Material.DatePicker">`<br/>
+        `<item name="android:datePickerMode">spinner</item>`<br/>
+    `</style>`<br/><br/>
+    `<style name="PickerEditText">`<br/>
+        `<item name="android:textStyle">normal</item>`<br/>
+       ` <item name="android:textColor">@color/colorText</item>`<br/>
+   ` </style>`<br/><br/>
+`<style name="ButtonTheme" parent="Widget.AppCompat.Button.Borderless.Colored">`<br/>
+`<item name="android:tint">@color/colorAccentDark</item>`<br/>
+`<item name="android:textColor">@color/colorAccentDark</item>`<br/>
+`<item name="android:textStyle">bold</item>`<br/>
+`</style>`
 ## Calendar format
 `<style name="DatePickerCalendar" parent="Theme.AppCompat.Light.Dialog">`<br/>
         `<item name="colorAccent">@color/colorAccent</item>`<br/>
@@ -50,4 +62,9 @@ Initializes DatePickerDialog.OnDateSetListener listener that can be used to set 
         `<item name="android:textColorSecondary">@color/colorPrimary</item>`<br/>
         `<item name="android:buttonBarNegativeButtonStyle">@style/ButtonTheme</item>`<br/>
         `<item name="android:buttonBarPositiveButtonStyle">@style/ButtonTheme</item>`<br/>
-    `</style>`
+    `</style>`<br/><br/>
+`<style name="ButtonTheme" parent="Widget.AppCompat.Button.Borderless.Colored">`<br/>
+`<item name="android:tint">@color/colorAccentDark</item>`<br/>
+`<item name="android:textColor">@color/colorAccentDark</item>`<br/>
+`<item name="android:textStyle">bold</item>`<br/>
+`</style>`

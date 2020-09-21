@@ -16,7 +16,7 @@ Parameters:<br/>
 * _`CharSequence[] entries`_ - array that contains entries for adapter
 * _`CharSequence[] values`_ - array that contains values for adapter
 * _`int textViewResourceId`_ - layout ID for spinner adapter
-## Public functions
+## Public methods
 ### `public CharSequence[] getValues()`
 Returns array of values that correspond dropdown entries
 ### `public CharSequence getValue(int position)`

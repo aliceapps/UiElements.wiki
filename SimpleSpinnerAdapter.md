@@ -2,19 +2,19 @@
 ### `public SimpleSpinnerAdapter(@NonNull Context context, int entries, int values)`
 Parameters:<br/>
 * context - current context
-* entries - entries that Spinner shows
-* values - values that will be stored in the database<p>
+* entries - id of string-array that contains entries for adapter
+* values - id of string-array that contains values for adapter
 ### `public SimpleSpinnerAdapter(@NonNull Context context, int entries, int values, int textViewResourceId)`
 Parameters:<br/>
 * context - current context
-* entries - entries that Spinner shows
-* values - values that will be stored in the database
+* entries - id of string-array that contains entries for adapter
+* values - id of string-array that contains values for adapter
 * textViewResourceId - layout ID for spinner adapter
 ### `SimpleSpinnerAdapter(@NonNull Context context, @NonNull CharSequence[] entries, @NonNull CharSequence[] values, int textViewResourceId)`
 Parameters:<br/>
 * context - current context
-* entries - entries that Spinner shows
-* values - values that will be stored in the database
+* entries - array that contains entries for adapter
+* values - array that contains values for adapter
 * textViewResourceId - layout ID for spinner adapter
 ## Public functions
 ### `public CharSequence[] getValues()`

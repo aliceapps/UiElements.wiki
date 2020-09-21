@@ -33,3 +33,19 @@ Returns array of values that correspond dropdown entries
 Returns value of currently selected entry<br/>
 Parameters:<br/>
 * position - currently selected position
+## Resources
+### Entries resource example
+`<string-array name="gender">`<br/>
+    `<item>Male</item>`<br/>
+    `<item>Female</item>`<br/>
+`</string-array>`
+### Values resource example
+`<string-array name="gender">`<br/>
+    `<item>_male</item>`<br/>
+    `<item>_female</item>`<br/>
+`</string-array>`
+### Images resource example
+`<integer-array name="pet_images">`<br/>
+        `<item>@drawable/male</item>`<br/>
+        `<item>@drawable/female</item>`<br/>
+    `</integer-array>`

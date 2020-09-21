@@ -45,7 +45,7 @@ Parameters:<br/>
     `<item>_female</item>`<br/>
 `</string-array>`
 ### Images resource example
-`<integer-array name="pet_images">`<br/>
+`<integer-array name="images">`<br/>
         `<item>@drawable/male</item>`<br/>
         `<item>@drawable/female</item>`<br/>
     `</integer-array>`

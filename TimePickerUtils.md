@@ -1,3 +1,14 @@
+## How to implement
+Example:<br/>
+`final TimePickerUtils utils = new TimePickerUtils(timeField, this);`<br/>
+        `final TimePickerDialog.OnTimeSetListener listener = utils.loadTimePickerListener();`<br/>
+        `timeField.setOnClickListener(view -> {`<br/>
+            `try {`<br/>
+                `utils.showTimePicker(listener, false);`<br/>
+            `} catch (Throwable throwable) {`<br/>
+                `throwable.printStackTrace();`<br/>
+            `}`<br/>
+        `});`
 ## TimePickerUtils constructors
 ### `TimePickerUtils(TextInputEditText dateView, @NonNull AppCompatActivity activity)`
 Parameters:<br/>

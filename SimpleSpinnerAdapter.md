@@ -1,3 +1,10 @@
+## How to implement
+It's possible to initialize **SimpleSpinnerAdapter** programmatically.<br/>
+Example:<br/>
+`SimpleSpinnerAdapter adapterEntries = new SimpleSpinnerAdapter(context, entries, values, layoutId);`<br/>
+`adapterEntries.setDropDownViewResource(layoutId);`<br/>
+`setAdapter(adapterEntries);`
+
 ## Available SimpleSpinnerAdapter constructors
 ### `SimpleSpinnerAdapter(@NonNull Context context, int entries, int values)`
 Parameters:<br/>

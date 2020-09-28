@@ -1,3 +1,10 @@
+## How to implement
+It's possible to initialize ImageSpinnerAdapter programmatically.<br/>
+Example:<br/>
+`ImageSpinnerAdapter adapterEntries = new ImageSpinnerAdapter(context, entries, values, layoutId, imagesId);`<br/>
+`adapterEntries.setDropDownViewResource(layoutId);`<br/>
+`setAdapter(adapterEntries);`
+
 ## Available ImageSpinnerAdapter constructors
 ### `ImageSpinnerAdapter(@NonNull Context context, int entries, int values, int images)`
 Parameters:<br/>

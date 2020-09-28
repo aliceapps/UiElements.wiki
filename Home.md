@@ -10,6 +10,9 @@ UI Elements library contains several custom views and helper classes <br/>
 * [ImageSpinnerAdapter](https://github.com/aliceapps/UiElements/wiki/ImageSpinnerAdapter)
 * [DatePickerUtils](https://github.com/aliceapps/UiElements/wiki/DatePickerUtils)
 * [TimePickerUtils](https://github.com/aliceapps/UiElements/wiki/TimePickerUtils)
+### Data Binding
+* [RecyclerViewBinding](https://github.com/aliceapps/UiElements/wiki/RecyclerViewBinding)
+* [AutoCompleteBinding](https://github.com/aliceapps/UiElements/wiki/AutoCompleteBinding)
 
 ## How to implement
 ### SimpleSpinnerView

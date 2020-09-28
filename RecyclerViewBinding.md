@@ -1,5 +1,5 @@
-RecyclerViewBinding provides custom attributes and BindingAdapters that can be used for 2-way data binding.
-### How to implement
+**RecyclerViewBinding** provides custom attributes and BindingAdapters that can be used for 2-way data binding.
+## How to implement
 Example:<br/>
 `<androidx.recyclerview.widget.RecyclerView`<br/>
                 `android:id="@+id/categoryList"`<br/>
@@ -12,6 +12,6 @@ Example:<br/>
                 `app:layout_constraintRight_toRightOf="parent"`<br/>
                 `app:layout_constraintTop_toTopOf="parent"/>`<br/>
 
-### Attributes:
+## Attributes:
 _`app:adapter`_ - `RecyclerView.Adapter<?>` adapter that will be used in `RecyclerView`<br/>
 _`app:decoration`_ - `RecyclerView.ItemDecoration` decoration that will be used in `RecyclerView` if needed

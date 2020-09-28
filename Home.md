@@ -13,6 +13,7 @@ UI Elements library contains several custom views and helper classes <br/>
 ### Data Binding
 * [RecyclerViewBinding](https://github.com/aliceapps/UiElements/wiki/RecyclerViewBinding)
 * [AutoCompleteBinding](https://github.com/aliceapps/UiElements/wiki/AutoCompleteBinding)
+* [BindingConverters](https://github.com/aliceapps/UiElements/wiki/BindingConverters)
 
 ## How to install the library
 Add the dependency<br/>

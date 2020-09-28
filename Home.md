@@ -1,4 +1,4 @@
-### Current version: 1.1
+### Current version: 1.2
 UI Elements library contains several custom views and helper classes <br/>
 ### Currently implemented views:
 * [SimpleSpinnerView](https://github.com/aliceapps/UiElements/wiki/SimpleSpinnerView)
